@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1191px;
+    margin-left:  auto;
+    margin-right: auto;
+}
+.job-name{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 70px;
+}
+.card{
+   padding: 30px 20px;
+   border-radius: 20px;
+   transition: all 0.4s linear;
+    text-align: center;
+    width: 290px;
+
+}
+
+.card:hover{
+    box-shadow: 5px 5px 20px rgb(39, 8, 176);
+}
+.card:hover img{
+    box-shadow: 5px 5px 20px rgb(255, 0, 0);
+    border-radius: 50%;
+         transition: all 0.4s linear;
+
+
+}
+.cards{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
